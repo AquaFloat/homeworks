@@ -25,7 +25,7 @@ int main()
       }
   printf("排序结果为：");
   for (int i =0 ; i < 4 ;i++){
-    printf("%i,", a[i]);
+    printf("%d,", a[i]);
   }
   return EXIT_SUCCESS;
 }
