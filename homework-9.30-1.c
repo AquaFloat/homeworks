@@ -5,7 +5,7 @@
 int main()
 {
   float x,y;
-  puts("请输入x(Y保留两位小数输出）");
+  puts("请输入x（Y保留两位小数输出）");
   scanf("%f",&x);
   if (x < 1) {
     y = x;
