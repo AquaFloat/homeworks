@@ -8,6 +8,16 @@ void swap(int *x,int *y){
   *y = tmp;
 }
 
+  // 冒泡排序
+void choose_life (int *a, bool big_or_small){
+  for (int i = 0 ; i < 3 ; i++)
+    for ( int j = 0 ; j < 3 -i ; j++)
+      if (big_or_small ? a[j] > a[j+1] : a[j] < a[j + 1])
+      {
+        swap(&a[j], &a[j+1]);
+      }
+}
+
 int main()
 {
   int a[4];
@@ -18,12 +28,8 @@ int main()
       return 1;
     }
   }
-  // 冒泡排序
-  for (int i = 0 ; i < 3 ; i++)
-    for ( int j =0 ; j < 3 -i ; j++)
-      if (a[j] > a[j+1]) {
-        swap(&a[j], &a[j+1]);
-      }
+  choose_life(a,4,true);
+  
   printf("排序结果为：");
   for (int i =0 ; i < 4 ;i++){
     printf("%d,", a[i]);
