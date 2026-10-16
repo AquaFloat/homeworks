@@ -28,9 +28,15 @@ int main()
       return 1;
     }
   }
-  choose_life(a,4,true);
   
-  printf("排序结果为：");
+  choose_life(a,true);
+  printf("升序排序结果为：");
+  for (int i =0 ; i < 4 ;i++){
+    printf("%d,", a[i]);
+  }
+  
+  choose_life(a,false);
+  printf("\n降序排序结果为：");
   for (int i =0 ; i < 4 ;i++){
     printf("%d,", a[i]);
   }
