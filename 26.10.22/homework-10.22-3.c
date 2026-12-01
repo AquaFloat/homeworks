@@ -1,3 +1,4 @@
+// 这个是🐖写的，别看。
 #include <stdbool.h>
 #include <stdio.h>
 #include <stdlib.h>
