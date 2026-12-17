@@ -12,7 +12,6 @@ void sortNames(const char *name[], int n) {
       }
     }
   }
-  std::cout << '\n';
 }
 
 int main() {
@@ -24,7 +23,7 @@ int main() {
   sortNames(name, 4);
   //  std::sort(std::begin(name), std::end(name),
   //          [](const char *a, const char *b) { return std::strcmp(a, b) < 0; });
-
+  std::cout << '\n';
   for (const char *x : name) {
     std::cout << x << ' ';
   }
