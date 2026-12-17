@@ -6,4 +6,6 @@
 - README.md 的作用是让你看见这些
 - \_template.cpp 是模板
 
+- [ ]成为计算机大手子
+
 HENU 2026
